@@ -13,3 +13,22 @@ Speaker+ → pin 6: SPK_1 <br>
 Speaker- → pin 8: SPK_2 <br>
 Button1 → pin 14: IO_2 <br>
 Button2 → pin 16: IO_1 <br>
+
+<br><br>
+
+## Button Actions <br>
+Button 1:
+- Press: Previous Track
+- Hold: Increase Volume
+
+Button 2:
+- Press: Next Track
+- Hold: Decrease Volume
+
+<br><br>
+
+## Song List
+- Track 0001: Coconut Mall - Mario Kart Wii (2008)
+- Track 0002: 3D Pinball for Windows - Space Cadet (1995)
+- Track 0003: Rainbow Road - Mario Kart Wii (2008)
+- Track 0004: Toad's Factory - Mario Kart Wii (2008)
